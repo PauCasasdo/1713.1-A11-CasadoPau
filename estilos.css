@@ -100,3 +100,15 @@
     transform: scale(1.1);
     transition: all 0.3s ease;
 }
+
+
+/* Transiciones entre pantallas */
+
+.webpokemons {
+    -webkit-animation: fadein 1s linear forwards;
+}
+
+@-webkit-keyframes fadein {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
