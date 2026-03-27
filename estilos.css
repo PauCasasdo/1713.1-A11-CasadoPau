@@ -34,6 +34,10 @@
     line-height: 85%;
 }
 
+.pokemons:hover {
+    font-size: 35px;
+}
+
 /*Paginas de los pokemons*/
 
 .webpokemons {
@@ -80,4 +84,19 @@
     margin-left: 43%;
     margin-right: 43%;
     border-radius: 5px;
+    
+}
+
+/*Animaciones */
+
+.volver:hover {
+    background-color: rgb(100, 0, 0);
+    font-size: 35px;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+.imgpokemon:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease;
 }
