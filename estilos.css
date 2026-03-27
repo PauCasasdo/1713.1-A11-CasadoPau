@@ -1,0 +1,83 @@
+/*Cambio de la fuente*/
+
+@font-face {
+    font-family: ArcadeClassic;
+    src: local(ArcadeClassic), url('./fuentes/ARCADECLASSIC.TTF') format('truetype');
+}
+
+/*Pagina de la web principal*/
+.webinicio {
+    background-image: url('./img/kanto-map.jpeg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    }
+
+.titulo {
+    font-family: "ArcadeClassic";
+    font-size:  50px;
+    font-weight: 200;
+    background-color: rgba(57, 57, 57, 0.8);
+    color: white;
+    text-align: center;
+    margin-left: 44%;
+    margin-right: 44%;
+    border-radius: 10px;
+    }
+
+.pokemons {
+    font-family: "ArcadeClassic";
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
+    line-height: 85%;
+}
+
+/*Paginas de los pokemons*/
+
+.webpokemons {
+    background-color: antiquewhite;
+}
+
+.titulopokemon {
+    font-family: "ArcadeClassic";
+    font-size: 50px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.tipopokemon {
+    font-family: "ArcadeClassic";
+    font-size: 30px;
+    color: black;
+    background-color: orange;
+    border-radius: 5px;
+}
+
+.textospokemon {
+    font-family: "ArcadeClassic";
+    font-size: 30px;
+}
+
+.evoluciones {
+    font-family: "ArcadeClassic";  
+    font-size: 30px;
+    text-align: center;
+}
+
+.tablaevoluciones {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.volver {
+    font-family: "ArcadeClassic";
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    background-color: red;
+    margin-left: 43%;
+    margin-right: 43%;
+    border-radius: 5px;
+}
